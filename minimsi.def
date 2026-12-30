@@ -1,0 +1,85 @@
+LIBRARY     OPENGL32
+DESCRIPTION 'MiniMSI - GLQuake to Matrox Simple Interface bridge'
+
+EXPORTS
+    wglCreateContext
+    wglDeleteContext
+    wglMakeCurrent
+    wglGetCurrentContext
+    wglGetCurrentDC
+    wglGetProcAddress
+    ChoosePixelFormat
+    SetPixelFormat
+    DescribePixelFormat
+    SwapBuffers
+    wglChoosePixelFormat
+    wglSetPixelFormat
+    wglDescribePixelFormat
+    wglGetPixelFormat
+    wglSwapBuffers
+
+    glViewport
+    glDepthRange
+    glClearColor
+    glClearDepth
+    glClear
+    glEnable
+    glDisable
+    glDepthFunc
+    glDepthMask
+    glColorMask
+    glCullFace
+    glShadeModel
+    glPolygonMode
+    glAlphaFunc
+    glBlendFunc
+    glHint
+    glFinish
+    glFlush
+    glDrawBuffer
+    glReadBuffer
+    glGetFloatv
+    glFogi
+    glFogf
+    glFogfv
+    glTexSubImage2D
+    glReadPixels
+    glTexEnvf
+    glTexEnvi
+    glTexParameterf
+    glTexParameteri
+
+    glMatrixMode
+    glLoadIdentity
+    glLoadMatrixf
+    glMultMatrixf
+    glPushMatrix
+    glPopMatrix
+    glTranslatef
+    glScalef
+    glRotatef
+    glFrustum
+    glOrtho
+
+    glBegin
+    glEnd
+    glColor3f
+    glColor3fv
+    glColor4f
+    glColor4fv
+    glColor3ubv
+    glColor4ubv
+    glTexCoord2f
+    glTexCoord2fv
+    glVertex3f
+    glVertex3fv
+    glVertex2f
+
+    glGenTextures
+    glDeleteTextures
+    glBindTexture
+    glTexImage2D
+
+    glGetString
+    glGetIntegerv
+    glGetError

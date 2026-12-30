@@ -1,0 +1,11 @@
+# Matrox's files: get them from the MSI SDK (see README)
+msi95.h
+Msi95.lib
+Msi95.dll
+# build output
+*.o
+*.obj
+dump.txt
+exports.txt
+minimsi.lnk
+opengl32.dll
