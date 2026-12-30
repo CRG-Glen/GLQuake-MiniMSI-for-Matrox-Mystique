@@ -9,8 +9,8 @@ Simple Interface (MSI). It works the way 3dfx's MiniGL did for the Voodoo: put
 the DLL next to `glquake.exe` and run the game.
 
 - Textured, Z-buffered and lit by Quake's own lightmaps
-- Animated water and sky, light from shots and explosions (see
-  `gl_flashblend` below), and flashes for damage and pickups
+- Animated water and sky, light from shots and explosions (with GLQuake's
+  `gl_flashblend 0`), and flashes for damage and pickups
 - Matrox's own splash screen at start-up, as the MSI manual asks for
 - Written for speed on an original Pentium
 
@@ -69,16 +69,6 @@ Watch that Windows does not add `.txt` to the name.
 | `MINIMSI.FLASH` | Strength of the screen flash, `0.1` to `10` (default `3`), or `0` for off. A second number sets the underwater colour (default `1`, `0` = none). |
 | `MINIMSI.STATS` | Empty file: writes frame rates and timings to `minimsi_stats.txt`. Costs about 0.3 fps. |
 
-GLQuake settings worth trying:
-
-| Setting | Effect |
-|---|---|
-| `gl_flashblend 0` | Shots and explosions light up the walls. GLQuake does not save this, so put it in `autoexec.cfg`. |
-| `r_drawviewmodel 0` | Hides the weapon, often a few hundred triangles. |
-| `gl_subdivide_size 256` | Fewer sky and water pieces. Takes effect at the next map. |
-
-Leave `gl_texsort` at 1 (the default), as the lighting depends on it.
-
 ## Limits
 
 - No texture filtering: the Mystique cannot do it.
@@ -87,6 +77,7 @@ Leave `gl_texsort` at 1 (the default), as the lighting depends on it.
 - Full-screen flashes are a tint, because the card cannot blend a see-through
   colour over the picture.
 - GLQuake's `screenshot` command does not work.
+- `gl_texsort` must stay at 1, GLQuake's default, or the lighting is lost.
 - Only written for and tested with GLQuake. Other OpenGL games will not work
   without changes.
 
