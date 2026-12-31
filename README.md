@@ -43,12 +43,15 @@ Compare its size with the one in the zip.
 
 ## Speed
 
-`timedemo demo1` with lighting on, on real hardware with a 4 MB Mystique:
+`timedemo demo1` on real hardware with a 4 MB Mystique, against Quake's own
+software renderer on the same PC. MiniMSI has its lighting on.
 
-| Processor | 640x480 | 512x384 |
-|---|---|---|
-| Pentium 100 | about 18 fps | about 20 fps |
-| Pentium 200 | about 22 fps | not tested |
+| Processor | Resolution | Software | MiniMSI | Gain |
+|---|---|---|---|---|
+| Pentium 100 | 512x384 | 13.5 fps | **20.0 fps** | 48% |
+| Pentium 100 | 640x480 | 10.8 fps | **18.7 fps** | 73% |
+| Pentium 200 | 512x384 | 18.3 fps | **27.7 fps** | 51% |
+| Pentium 200 | 640x480 | 14.8 fps | **22.1 fps** | 49% |
 
 ## Keys and options
 
