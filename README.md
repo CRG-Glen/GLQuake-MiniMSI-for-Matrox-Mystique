@@ -43,10 +43,10 @@ Compare its size with the one in the zip.
 
 ## Speed
 
-`timedemo demo1` on real hardware with a 4 MB Mystique, against Quake's own
-software renderer on the same PC. MiniMSI has its lighting on.
+`timedemo demo1` on real hardware with a 4 MB Mystique, against WinQuake's
+software rendering on the same PC. MiniMSI has its lighting on.
 
-| Processor | Resolution | Software | MiniMSI | Gain |
+| Processor | Resolution | WinQuake (software) | GLQuake with MiniMSI | Gain |
 |---|---|---|---|---|
 | Pentium 100 | 512x384 | 13.5 fps | **20.0 fps** | 48% |
 | Pentium 100 | 640x480 | 10.8 fps | **18.7 fps** | 73% |
