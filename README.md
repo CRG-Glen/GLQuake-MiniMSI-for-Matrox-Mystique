@@ -2,10 +2,17 @@
 
 **GLQuake, hardware accelerated on a Matrox Mystique.**
 
+<p>
+  <img src="docs/mystique-start.png" width="49%" alt="Quake's start map running on a Matrox Mystique">
+  <img src="docs/mystique-base.png" width="49%" alt="A Quake base level running on a Matrox Mystique">
+</p>
+
+*Captured from a real Mystique at 640x480.*
+
 As far as we know, the Mystique (1996) never had an OpenGL driver that could
-run GLQuake. MiniMSI is an `opengl32.dll` that takes the OpenGL calls GLQuake makes and
-turns them into calls to Matrox's own 3D library for the card, the Matrox
-Simple Interface (MSI). It works the way 3dfx's MiniGL did for the Voodoo: put
+run GLQuake. MiniMSI is an `opengl32.dll` that takes the OpenGL calls GLQuake
+makes and turns them into calls to Matrox's own 3D library for the card, the
+Matrox Simple Interface (MSI). It works the way 3dfx's MiniGL did for the Voodoo: put
 the DLL next to `glquake.exe` and run the game.
 
 - Textured, Z-buffered and lit by Quake's own lightmaps
@@ -13,11 +20,6 @@ the DLL next to `glquake.exe` and run the game.
   `gl_flashblend 0`), and flashes for damage and pickups
 - Matrox's own splash screen at start-up, as the MSI manual asks for
 - Written for speed on an original Pentium
-
-![The same views in real OpenGL and in MiniMSI](docs/lighting.png)
-
-*Two views in LibreQuake, drawn on a PC: real OpenGL on the left, MiniMSI with
-a software stand-in for the card on the right.*
 
 ## What you need
 
@@ -101,6 +103,13 @@ Watch that Windows does not add `.txt` to the name.
   all come from one 256-colour palette, so the colours are exactly the same
   in half the memory.
 
+This is how close the lighting comes to real OpenGL:
+
+![The same views in real OpenGL and in MiniMSI](docs/lighting.png)
+
+*Two views in LibreQuake, drawn on a PC: real OpenGL on the left, MiniMSI with
+a software stand-in for the card on the right.*
+
 `minimsi.c` is commented throughout.
 
 ## Building
@@ -123,14 +132,14 @@ The code has to stay C89.
 - **Matrox Graphics** for MSI, and **kytulendu** for preserving the SDK.
 - **id Software** for releasing GLQuake's source, which showed exactly what
   the game asks of OpenGL.
-- The picture above uses maps and textures from
+- The lighting comparison uses maps and textures from
   [LibreQuake](https://github.com/lavenderdotpet/LibreQuake), under
   [its own licence](docs/LIBREQUAKE-COPYING.txt).
 
 ## Licence
 
 MIT, see [LICENSE](LICENSE). It covers this project's own files, not the
-LibreQuake artwork in the picture, and not `Msi95.dll`. That file is Copyright
+game artwork in the pictures (Quake is id Software's), and not `Msi95.dll`. That file is Copyright
 1996 Matrox Graphics Inc. and is supplied unchanged in the release zip because
 MiniMSI cannot run without it.
 
